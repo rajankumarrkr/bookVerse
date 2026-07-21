@@ -1,0 +1,15 @@
+{
+  "name": "bookverse",
+  "version": "1.0.0",
+  "description": "One App. Every Book. Every Student.",
+  "private": true,
+  "scripts": {
+    "server:dev": "cd server && npm run dev",
+    "server:build": "cd server && npm run build",
+    "server:seed": "cd server && npm run seed",
+    "mobile:start": "cd mobile && npx expo start",
+    "mobile:android": "cd mobile && npx expo start --android",
+    "mobile:ios": "cd mobile && npx expo start --ios",
+    "install:all": "npm install && cd server && npm install && cd ../mobile && npm install"
+  }
+}
